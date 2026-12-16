@@ -10,4 +10,4 @@ Carla is an open source simulator for autonomous driving research. It was develo
 # Documentation and installation assistance for Carla.
 Google document: https://docs.google.com/document/d/1qDBnhSj2lxFK4OhuTeYrIeLtNEXF8jlbgbq_RXuH1LM/edit?tab=t.0
 
-# Team report: https://docs.google.com/document/d/1vuBCzHfBex8a50VtKZ-Tj3vAUV895vwuCDxUtWZCHH0/edit?tab=t.0
+Team report: https://docs.google.com/document/d/1vuBCzHfBex8a50VtKZ-Tj3vAUV895vwuCDxUtWZCHH0/edit?tab=t.0
